@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AsuranSiap — Histori Pembelian</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <div class="logo">AsuranSiap</div>
+
+      <nav class="menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="detail-mobil.html">Asuransi Mobil</a></li>
+          <li><a href="detail-kesehatan.html">Asuransi Kesehatan</a></li>
+          <li><a href="detail-jiwa.html">Asuransi Jiwa</a></li>
+        </ul>
+      </nav>
+      <div class="auth">
+        <a href="login.html" class="btn-login">Login</a>
+        <a href="signup.html" class="btn-signup">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="auth-card">
+      <div class="card">
+        <h1>Histori Pembelian</h1>
+        
+        <div style="text-align:right; margin-bottom:1rem">
+          <button id="hapusHistori" class="btn-primary">Hapus Semua Histori</button>
+        </div>
+
+        <table class="histori-table">
+          <thead>
+            <tr>
+              <th>Produk</th>
+              <th>Jenis</th>
+              <th>Tanggal</th>
+              <th>Harga Premi</th>
+              <th>Status</th>
+              <th>Metode</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="historiBody">
+            <tr><td colspan="7" style="text-align:center">Belum ada transaksi</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

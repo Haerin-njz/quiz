@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AsuranSiap — Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <div class="logo">AsuranSiap</div>
+
+      <nav class="menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#produk">Asuransi Mobil</a></li>
+          <li><a href="index.html#produk">Asuransi Kesehatan</a></li>
+          <li><a href="index.html#produk">Asuransi Jiwa</a></li>
+        </ul>
+      </nav>
+      <div class="auth">
+        <a href="login.html" class="btn-login">Login</a>
+        <a href="signup.html" class="btn-signup">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="auth-card">
+      <div class="card">
+        <h1>Masuk ke AsuranSiap</h1>
+
+        <form id="loginForm" novalidate>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="email@contoh.com" required />
+
+          <label for="password">Kata Sandi</label>
+          <input type="password" id="password" name="password" placeholder="Masukkan kata sandi" required />
+
+          <div id="loginError" class="form-error" aria-live="polite"></div>
+
+          <button type="submit" class="btn-primary">Masuk</button>
+        </form>
+
+        <p style="text-align:center;margin-top:.75rem">
+          Belum punya akun? <a href="signup.html">Daftar di sini</a>
+        </p>
+        <p style="text-align:center;margin-top:.25rem">
+          <a href="index.html">Kembali ke Home</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

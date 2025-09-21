@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AsuranSiap — Beli Asuransi Mobil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <div class="logo">AsuranSiap</div>
+
+      <nav class="menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="detail-mobil.html">Asuransi Mobil</a></li>
+          <li><a href="detail-kesehatan.html">Asuransi Kesehatan</a></li>
+          <li><a href="detail-jiwa.html">Asuransi Jiwa</a></li>
+        </ul>
+      </nav>
+      <div class="auth">
+        <a href="login.html" class="btn-login">Login</a>
+        <a href="signup.html" class="btn-signup">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="auth-card">
+      <div class="card">
+        <h1>Form Pembelian Asuransi Mobil</h1>
+
+        <form id="mobilForm" novalidate>
+          <label for="merk">Merk Mobil</label>
+          <input type="text" id="merk" required>
+
+          <label for="jenis">Jenis Mobil</label>
+          <input type="text" id="jenis" required>
+
+          <label for="tahun">Tahun Pembuatan</label>
+          <input type="number" id="tahun" min="1980" max="2025" required>
+
+          <label for="harga">Harga Mobil (Rp)</label>
+          <input type="number" id="harga" required>
+
+          <label for="plat">Nomor Plat Mobil</label>
+          <input type="text" id="plat" required>
+
+          <label for="mesin">Nomor Mesin</label>
+          <input type="text" id="mesin" required>
+
+          <label for="rangka">Nomor Rangka</label>
+          <input type="text" id="rangka" required>
+
+          <label for="pemilik">Nama Pemilik</label>
+          <input type="text" id="pemilik" required>
+
+          <label for="foto">Upload Foto Kendaraan (zip/jpg/png)</label>
+          <input type="file" id="foto" multiple accept=".jpg,.jpeg,.png,.zip" required>
+
+          <div id="mobilError" class="form-error"></div>
+
+          <div style="margin:1rem 0; text-align:center">
+            <p><strong>Premi per Tahun:</strong> <span id="premiMobil">Rp 0</span></p>
+          </div>
+
+          <button type="submit" class="btn-primary">Hitung & Checkout</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

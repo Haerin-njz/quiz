@@ -1,0 +1,255 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.6;
+  color: #112D4E;
+}
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+
+.navbar {
+  background: #F9F7F7;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+.navbar .logo a {
+  color: #3F72AF;
+  font-size: large;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar .menu ul {
+  list-style: none;
+  display: flex;
+}
+.navbar .menu li {
+  margin-left: 1.5rem;
+}
+.navbar .menu a {
+  text-decoration: none;
+  color: #112D4E;
+  font-weight: bold;
+}
+.navbar .auth a {
+  margin-left: 1rem;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  border: 1px solid #3F72AF;
+  border-radius: 4px;
+  color: #3F72AF;
+}
+.navbar .auth .btn-signup {
+  background: #3F72AF;
+  color: #F9F7F7;
+}
+
+
+.kata {
+  background: linear-gradient(rgba(63,114,175,0.7), rgba(63,114,175,0.7)), url('img.kata-bg.jpg') center/cover no-repeat;
+  color: #F9F7F7;
+  padding: 4rem 0;
+  text-align: center;
+}
+.kata h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.kata p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+.btn-primary {
+  background: #3F72AF;
+  color: #F9F7F7;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+/* Produk Kategori */
+.produk-kategori {
+  padding: 3rem 0;
+}
+.produk-kategori h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.grid-produk {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+.kotak-produk {
+  background: #F9F7F7;
+  border: 1px solid #DBE2EF;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+.kotak-produk:hover {
+  transform: translateY(-5px);
+}
+.kotak-produk img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+.kotak-produk h3 {
+  margin: 1rem 0 0.5rem;
+}
+.kotak-produk p {
+  margin: 0 1rem 1rem;
+}
+
+
+.detail-produk .container {
+  padding: 3rem 0;
+}
+.detail-produk img {
+  width: 100%;
+  max-width: 600px;
+  display: block;
+  margin: 0 auto 2rem;
+}
+.detail-produk h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+.detail-produk h2 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+.detail-produk p, .detail-produk ul {
+  max-width: 800px;
+  margin: auto 0 auto auto;
+  margin-bottom: 1rem;
+}
+.detail-produk ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+}
+
+.footer {
+  background: #DBE2EF;
+  padding: 2rem 0;
+  text-align: center;
+  color: #112D4E;
+}
+.footer-links a {
+  color: #112D4E;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+/*Login*/
+.auth-card {
+  padding: 3rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 100%;
+  max-width: none;
+  margin: 0 auto;
+  display: table;
+  box-shadow: 0 8px 30px rgba(17, 45, 78, 0.06);
+  color: #112D4E;
+}
+.card h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.4rem;
+}
+.card label {
+  display: block;
+  margin-top: 0.6rem;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+.card input[type="email"],
+.card input[type="password"],
+.card input[type="text"],
+.card select {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #DBE2EF;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+}
+.card input:focus {
+  box-shadow: 0 0 0 3px rgba(63,114,175,0.08);
+  border-color: #3F72AF;
+}
+.form-error {
+  color: #c33;
+  margin-top: 0.5rem;
+  min-height: 1.1em;
+}
+.toast {
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  background: #3F72AF;
+  color: #fff;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(17, 45, 78, 0.12);
+  display: none;
+  z-index: 9999;
+  transition: opacity 0.25s ease;
+}
+
+/* Tabel Histori */
+.histori-table {
+  width: 100%auto;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  text-align: center;
+}
+.histori-table th, .histori-table td {
+  border: 1px solid #DBE2EF ;
+  padding: 0.6rem;
+  text-align: center;
+}
+.histori-table th {
+  width: auto;
+  background: #F9F7F7;
+  font-weight: bold;
+  margin: auto;
+  text-align: center;
+}
+ .btn-hapus {
+  background: crimson;
+  color: #fff;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.btn-hapus:hover {
+  background: darkred;
+}

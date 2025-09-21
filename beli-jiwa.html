@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AsuranSiap — Beli Asuransi Jiwa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <div class="logo">AsuranSiap</div>
+
+      <nav class="menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="detail-mobil.html">Asuransi Mobil</a></li>
+          <li><a href="detail-kesehatan.html">Asuransi Kesehatan</a></li>
+          <li><a href="detail-jiwa.html">Asuransi Jiwa</a></li>
+        </ul>
+      </nav>
+      <div class="auth">
+        <a href="login.html" class="btn-login">Login</a>
+        <a href="signup.html" class="btn-signup">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="auth-card">
+      <div class="card">
+        <h1>Form Pembelian Asuransi Jiwa</h1>
+
+        <form id="jiwaForm" novalidate>
+          <label for="nama">Nama Lengkap (sesuai KTP)</label>
+          <input type="text" id="nama" required>
+
+          <label for="lahir">Tanggal Lahir</label>
+          <input type="date" id="lahir" required>
+
+          <label for="pertanggungan">Besaran Pertanggungan</label>
+          <select id="pertanggungan" required>
+            <option value="">-- Pilih --</option>
+            <option value="1000000000">Rp1.000.000.000</option>
+            <option value="2000000000">Rp2.000.000.000</option>
+            <option value="3500000000">Rp3.500.000.000</option>
+            <option value="5000000000">Rp5.000.000.000</option>
+            <option value="10000000000">Rp10.000.000.000</option>
+          </select>
+
+          <div id="jiwaError" class="form-error"></div>
+
+          <div style="margin:1rem 0; text-align:center">
+            <p><strong>Premi per Bulan:</strong> <span id="premiJiwa">Rp 0</span></p>
+          </div>
+
+          <button type="submit" class="btn-primary">Hitung & Checkout</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

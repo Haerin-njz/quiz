@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AsuranSiap — Checkout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <div class="logo">AsuranSiap</div>
+
+      <nav class="menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="detail-mobil.html">Asuransi Mobil</a></li>
+          <li><a href="detail-kesehatan.html">Asuransi Kesehatan</a></li>
+          <li><a href="detail-jiwa.html">Asuransi Jiwa</a></li>
+        </ul>
+      </nav>
+      <div class="auth">
+        <a href="login.html" class="btn-login">Login</a>
+        <a href="signup.html" class="btn-signup">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="auth-card">
+      <div class="card">
+        <h1>Checkout</h1>
+
+        <div id="checkoutInfo">
+          <p><strong>Produk:</strong> <span id="produk"></span></p>
+          <p><strong>Jenis:</strong> <span id="jenis"></span></p>
+          <p><strong>Tanggal:</strong> <span id="tanggal"></span></p>
+          <p><strong>Harga Premi:</strong> <span id="premi"></span></p>
+        </div>
+
+        <label for="metode">Metode Pembayaran</label>
+        <select id="metode" required>
+          <option value="">-- Pilih Metode --</option>
+          <option value="Transfer Bank">Transfer Bank</option>
+          <option value="Kartu Kredit">Kartu Kredit</option>
+          <option value="E-Wallet">E-Wallet</option>
+        </select>
+
+        <div id="checkoutError" class="form-error"></div>
+
+        <button id="btnBayar" class="btn-primary" style="margin-top:1rem">Bayar</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
